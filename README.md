@@ -12,3 +12,6 @@ Menggunakan CLI untuk operasi berkas dan navigasi.
 ## Perintah yang Dipelajari 
 pwd, ls, cd, mkdir, touch, cat, cp, mv, find 
 
+ 
+## catatan pengerjaan clone
+pengerjaan kombinasi dilakukan dari folder clone sebagai simulasi komputer ke dua.
